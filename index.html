@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prácitca 2 Formulario">
+    <meta name="author" content="Jorge">
+    
+    <title>Práctica CSS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header" >
+        <div class="header-content">
+            <h1><i class="fa-solid fa-plane-departure"></i> Viajero del Mundo</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Destinos</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="login.html" aria-label="Acceso usuarios"><i class="fa-solid fa-user"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" id="inicio">
+        
+        <main class="content-area">
+            
+            <article class="travel-post">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Torre Eiffel en París durante el día">
+                <h2>París: La Ciudad de la Luz</h2>
+                <div class="meta-info"><i class="fa-regular fa-calendar"></i> 12 Oct 2023 | <i class="fa-solid fa-tag"></i> Europa</div>
+                <p>París no es solo la Torre Eiffel. Descubre los pequeños cafés de Montmartre y pasea por las orillas del Sena al atardecer. Una experiencia inolvidable para cualquier viajero.</p>
+                <button class="mas-info">Leer más</button>
+            </article>
+
+            <article class="travel-post">
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80" alt="Calle iluminada con neones en Tokio">
+                <h2>Tokio: Tradición y Futuro</h2>
+                <div class="meta-info"><i class="fa-regular fa-calendar"></i> 25 Nov 2023 | <i class="fa-solid fa-tag"></i> Asia</div>
+                <p>Desde los templos antiguos de Asakusa hasta los rascacielos de Shibuya. Tokio ofrece una mezcla única de cultura milenaria y tecnología punta que te dejará sin aliento.</p>
+                <button class="mas-info">Leer más</button>
+            </article>
+
+            <article class="travel-post">
+                <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80" alt="Skyline de Nueva York y rascacielos">
+                <h2>Nueva York: La Gran Manzana</h2>
+                <div class="meta-info"><i class="fa-regular fa-calendar"></i> 05 Dic 2023 | <i class="fa-solid fa-tag"></i> América</div>
+                <p>La ciudad que nunca duerme te espera. Central Park, Times Square y la Estatua de la Libertad son solo el comienzo de una aventura urbana sin igual.</p>
+                <button class="mas-info">Leer más</button>
+            </article>
+
+        </main>
+
+        <aside class="barra-lateral">
+            <div class="caja-info">
+                <h3>Sobre Mí</h3>
+                <img src="image/yo.jpg" alt="Foto de perfil del autor" class="profile-pic">
+                <p>¡Hola! Soy un estudiante de DAW apasionado por viajar y programar. Bienvenido a mi zona de viajes.</p>
+            </div>
+
+            <div class="caja-info">
+                <h3>Categorías</h3>
+                <ul>
+                    <li><i class="fa-solid fa-mountain"></i> Montaña</li> <!-- Aqui utilizo el nombre que tiene la montaña en la pagina, al igual que loo puedo poner solido -->
+                    <li><i class="fa-solid fa-umbrella-beach"></i> Playa</li>
+                    <li><i class="fa-solid fa-city"></i> Ciudad</li>
+                    <li><i class="fa-solid fa-utensils"></i> Gastronomía</li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Viajero del Mundo - Práctica DAW</p>
+        <div class="social-icons">
+            <a href="#inicio" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#inicio" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#inicio" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#inicio" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>

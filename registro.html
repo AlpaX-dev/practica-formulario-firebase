@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Viajero del Mundo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <h1><a href="index.html" ><i class="fa-solid fa-plane-departure"></i> Viajero del Mundo</a></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Volver a Inicio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        
+            <h2>Crear Cuenta</h2>
+        
+        
+        <form id="registroForm">
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" placeholder="Calle, Ciudad...">
+            </div>
+
+            <div class="form-group">
+                <label for="anio">Año de nacimiento</label>
+                <input type="number" id="anio" min="1900" max="2025" placeholder="Ej: 2000">
+            </div>
+
+            <div class="form-group">
+                <label for="reg-email">Correo Electrónico</label>
+                <input type="text" id="reg-email" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reg-password">Contraseña</label>
+                <input type="password" id="reg-password" required>
+                <i class="fa-solid fa-eye password-toggle-icon" id="toggleRegPass"></i>
+            </div>
+
+            <div class="form-group">
+                <label for="reg-password-confirm">Repetir Contraseña</label>
+                <input type="password" id="reg-password-confirm" required>
+            </div>
+
+            <div class="form-group aviso-legal">
+                <input type="checkbox" id="lopd" required style="width:auto;">
+                <label for="lopd" style="font-weight:normal; font-size:0.85rem;">He leído y acepto la política de privacidad y protección de datos (LOPD).</label>
+            </div>
+
+            <button type="submit" class="btn-submit">Registrarse</button>
+        </form>
+
+        <p class="auth-switch">
+            ¿Ya tienes cuenta? <a href="login.html">Inicia Sesión</a>
+        </p>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Viajero del Mundo - Práctica DAW</p>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
